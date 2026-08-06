@@ -115,7 +115,7 @@ const Register = () => {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       className="form-control"
-                      placeholder="9876543210"
+                      placeholder="Enter your number"
                       required
                     />
                   </div>

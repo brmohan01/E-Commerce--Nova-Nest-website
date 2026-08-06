@@ -26,7 +26,7 @@ const DirectCheckoutPage = () => {
   const [cardCvc, setCardCvc] = useState("123");
   const [address, setAddress] = useState(auth?.user?.address || "");
   const [city, setCity] = useState(auth?.user?.city || auth?.user?.address || "");
-  const [phone, setPhone] = useState(auth?.user?.phone || "9876543210");
+  const [phone, setPhone] = useState(auth?.user?.phone || "");
   const [loadingPayment, setLoadingPayment] = useState(false);
   const [checkoutSuccess, setCheckoutSuccess] = useState(false);
   const [lastOrderId, setLastOrderId] = useState("");
